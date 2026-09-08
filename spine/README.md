@@ -8,6 +8,10 @@ palette, film grain and vignette, and Framer Motion animation throughout.
 
 - **Frontend:** React (Vite) + Tailwind CSS + Framer Motion
 - **Backend:** Node + Express + MongoDB (Mongoose) + JWT auth
+<img width="1917" height="1091" alt="Screenshot 2026-09-08 192000" src="https://github.com/user-attachments/assets/995f2174-97e5-47ab-a09d-5bf7ba317fa3" />
+<img width="1907" height="1090" alt="Screenshot 2026-09-08 192014" src="https://github.com/user-attachments/assets/c95ef248-233e-4a97-bdf9-5fe742120fe3" />
+<img width="1917" height="1088" alt="Screenshot 2026-09-08 192107" src="https://github.com/user-attachments/assets/4f67f93c-b52e-42fd-93f8-ec721659346c" />
+<img width="1917" height="1091" alt="Screenshot 2026-09-08 192119" src="https://github.com/user-attachments/assets/122076b1-8982-4018-bc86-a51558f365f0" />
 
 ---
 
