@@ -15,7 +15,7 @@ palette, film grain and vignette, and Framer Motion animation throughout.
 
 ---
 
-## 1. Prerequisites
+## 1. Prerequisite
 
 - Node.js 18+
 - A MongoDB database. **You can reuse the same Atlas cluster you already set
