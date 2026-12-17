@@ -17,7 +17,7 @@ palette, film grain and vignette, and Framer Motion animation throughout.
 
 ## 1. Prerequisite
 
-- Node.js 18+
+- Node.js 20.19+
 - A MongoDB database. **You can reuse the same Atlas cluster you already set
   up for Runway** — no new signup needed, just point the connection string
   at a different database name (`/spine` instead of `/runway`).

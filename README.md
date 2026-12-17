@@ -26,7 +26,7 @@ cinematic, animated interface.
 
 ## Getting started
 
-Requires Node.js 18+ and a MongoDB database (a free MongoDB Atlas cluster works).
+Requires Node.js 20.19+ and a MongoDB database (a free MongoDB Atlas cluster works).
 
 ```bash
 git clone https://github.com/Pranava-M/bookstore-spine.git
